@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>fsociety</title>
 
-  <!-- Font -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
 
   <style>
@@ -15,11 +14,42 @@
       box-sizing: border-box;
     }
 
+    html {
+      scroll-behavior: smooth;
+    }
+
     body {
       font-family: 'Roboto Mono', monospace;
-      background-color: #111;
+      background-color: #0f0f0f;
       color: #e10600;
+    }
+
+    /* ===== NAV ===== */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      background: rgba(0,0,0,0.85);
+      border-bottom: 1px solid #e10600;
+      padding: 15px 40px;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #e10600;
+      margin-right: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #ff4d4d;
+    }
+
+    /* ===== SECTIONS ===== */
+    section {
       min-height: 100vh;
+      padding: 120px 40px 60px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -27,50 +57,117 @@
       text-align: center;
     }
 
-    img {
-      width: 180px;
+    /* ===== HOME ===== */
+    #home img {
+      width: 420px;
+      max-width: 90%;
+      margin-bottom: 40px;
+      filter: drop-shadow(0 0 25px #e10600);
+    }
+
+    #home h1 {
+      font-size: 4rem;
       margin-bottom: 30px;
-      filter: drop-shadow(0 0 15px #e10600);
+      letter-spacing: 3px;
     }
 
-    h1 {
-      font-size: 3.5rem;
+    #home p {
+      max-width: 800px;
+      line-height: 1.7;
+      color: #ff5a5a;
+      font-size: 1.05rem;
+    }
+
+    /* ===== TOOLS ===== */
+    .tools-group {
+      max-width: 900px;
+      width: 100%;
+      margin-bottom: 50px;
+    }
+
+    .tools-group h2 {
+      font-size: 2rem;
       margin-bottom: 20px;
-      letter-spacing: 2px;
+      border-bottom: 1px solid #e10600;
+      padding-bottom: 10px;
     }
 
-    p {
-      max-width: 700px;
-      font-size: 1rem;
-      line-height: 1.6;
+    .tools-group a {
+      display: block;
+      margin: 10px 0;
       color: #ff4d4d;
+      text-decoration: none;
+    }
+
+    .tools-group a:hover {
+      color: #ffffff;
+    }
+
+    /* ===== INFO ===== */
+    #info p {
+      max-width: 900px;
+      line-height: 1.7;
+      color: #ff5a5a;
+      font-size: 1.05rem;
     }
 
     footer {
-      position: absolute;
-      bottom: 20px;
-      font-size: 0.8rem;
-      color: #777;
+      text-align: center;
+      padding: 30px;
+      color: #666;
+      border-top: 1px solid #222;
     }
   </style>
 </head>
 <body>
 
-  <!-- Logo -->
-  <img src="fsociety-logo.jpg" alt="fsociety logo">
+  <!-- NAV -->
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#tools">Tools</a>
+    <a href="#info">Info</a>
+  </nav>
 
-  <!-- Title -->
-  <h1>fsociety</h1>
+  <!-- HOME -->
+  <section id="home">
+    <img src="fsociety-logo.jpg" alt="fsociety logo">
+    <h1>fsociety</h1>
+    <p>
+      fsociety is an underground hacktivist collective focused on exposing corruption,
+      dismantling systems of control, and challenging corporate dominance.
+      The group believes that modern society is ruled by invisible structures of power
+      and that true freedom can only be achieved through awareness, anonymity,
+      and resistance against digital oppression.
+    </p>
+  </section>
 
-  <!-- Description -->
-  <p>
-    fsociety is an underground hacktivist group dedicated to exposing corruption,
-    fighting corporate control, and challenging modern systems of power.
-    Operating anonymously, fsociety believes that true freedom can only exist
-    when people regain control over their data, finances, and digital identities.
-  </p>
+  <!-- TOOLS -->
+  <section id="tools">
+    <div class="tools-group">
+      <h2>DDOS</h2>
+      <a href="https://github.com/Hexno1/Fsociety-DDosV3" target="_blank">Fsociety DDos V3</a>
+      <a href="https://github.com/novahub21-lab/Fsociety-Ddos" target="_blank">Fsociety DDoS</a>
+      <a href="https://github.com/Pyscodes-pro/FSOCIETY-DDOS" target="_blank">FSOCIETY DDOS</a>
+    </div>
 
-  <!-- Footer -->
+    <div class="tools-group">
+      <h2>HACKING</h2>
+      <a href="https://github.com/Manisso/fsociety" target="_blank">fsociety toolkit</a>
+      <a href="https://github.com/gdscsmit/fsociety" target="_blank">fsociety resources</a>
+    </div>
+  </section>
+
+  <!-- INFO -->
+  <section id="info">
+    <p>
+      This website is created for educational and entertainment purposes only.
+      All linked resources are publicly available repositories provided for
+      research, learning, and historical reference.
+      fsociety represents a fictional concept inspired by popular culture
+      and does not promote illegal activity.
+    </p>
+  </section>
+
   <footer>
     © fsociety — Control is an illusion
   </footer>
