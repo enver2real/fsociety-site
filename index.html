@@ -1,161 +1,78 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>fsociety</title>
-  <!-- Font hacker style -->
+
+  <!-- Font -->
   <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
+
   <style>
-    /* ===== Stile base ===== */
-    * { margin: 0; padding: 0; box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
     body {
       font-family: 'Roboto Mono', monospace;
-      background-color: #1a1919; /* sfondo aggiornato */
-      color: #0f0;
-      overflow-x: hidden;
-    }
-
-    /* ===== Header ===== */
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1rem 2rem;
-      background: rgba(0,0,0,0.7);
-      border-bottom: 1px solid #0f0;
-    }
-
-    header img {
-      height: 60px;
-      cursor: pointer;
-      transition: transform 0.3s ease;
-    }
-    header img:hover {
-      transform: rotate(20deg);
-    }
-
-    nav a {
-      color: #0f0;
-      text-decoration: none;
-      margin-left: 2rem;
-      font-weight: bold;
-      position: relative;
-    }
-    nav a::after {
-      content: '';
-      position: absolute;
-      width: 0;
-      height: 2px;
-      background: #0f0;
-      left: 0; bottom: -4px;
-      transition: width 0.3s;
-    }
-    nav a:hover::after {
-      width: 100%;
-    }
-
-    /* ===== Home Section ===== */
-    main {
+      background-color: #111;
+      color: #e10600;
+      min-height: 100vh;
       display: flex;
       flex-direction: column;
       align-items: center;
       justify-content: center;
-      height: calc(100vh - 80px);
       text-align: center;
-      animation: flicker 2s infinite;
+    }
+
+    img {
+      width: 180px;
+      margin-bottom: 30px;
+      filter: drop-shadow(0 0 15px #e10600);
     }
 
     h1 {
-      font-size: 4rem;
-      margin-bottom: 1rem;
-      position: relative;
+      font-size: 3.5rem;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
     }
 
-    /* Glitch effect */
-    .glitch {
-      position: relative;
-      color: #0f0;
-      font-size: 4rem;
-    }
-    .glitch::before,
-    .glitch::after {
-      content: attr(data-text);
-      position: absolute;
-      left: 0; top: 0;
-      width: 100%;
-      color: #0f0;
-      overflow: hidden;
-      clip: rect(0, 900px, 0, 0);
-    }
-    .glitch::before {
-      left: 2px;
-      text-shadow: -2px 0 red;
-      animation: glitchTop 2s infinite linear;
-    }
-    .glitch::after {
-      left: -2px;
-      text-shadow: -2px 0 blue;
-      animation: glitchBottom 2s infinite linear;
+    p {
+      max-width: 700px;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #ff4d4d;
     }
 
-    @keyframes glitchTop {
-      0% { clip: rect(0,900px,0,0); }
-      20% { clip: rect(0,900px,60px,0); }
-      40% { clip: rect(10px,900px,80px,0); }
-      60% { clip: rect(20px,900px,100px,0); }
-      80% { clip: rect(0,900px,50px,0); }
-      100% { clip: rect(0,900px,0,0); }
-    }
-
-    @keyframes glitchBottom {
-      0% { clip: rect(0,900px,0,0); }
-      20% { clip: rect(80px,900px,100px,0); }
-      40% { clip: rect(60px,900px,90px,0); }
-      60% { clip: rect(70px,900px,110px,0); }
-      80% { clip: rect(90px,900px,120px,0); }
-      100% { clip: rect(0,900px,0,0); }
-    }
-
-    /* ===== Footer ===== */
     footer {
       position: absolute;
-      bottom: 0;
-      width: 100%;
-      padding: 1rem;
-      text-align: center;
-      font-size: 0.9rem;
-      border-top: 1px solid #0f0;
-    }
-
-    /* ===== Flicker animation ===== */
-    @keyframes flicker {
-      0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
-      20%, 22%, 24%, 55% { opacity: 0.4; }
+      bottom: 20px;
+      font-size: 0.8rem;
+      color: #777;
     }
   </style>
 </head>
 <body>
 
-  <!-- Header -->
-  <header>
-    <img src="fsociety-logo.jpg" alt="fsociety logo">
-    <nav>
-      <a href="#">Home</a>
-      <a href="#">Tool</a>
-      <a href="#">Info</a>
-    </nav>
-  </header>
+  <!-- Logo -->
+  <img src="fsociety-logo.jpg" alt="fsociety logo">
 
-  <!-- Home -->
-  <main>
-    <h1 class="glitch" data-text="fsociety">fsociety</h1>
-    <p>Benvenuto nel mondo hacker più oscuro.</p>
-  </main>
+  <!-- Title -->
+  <h1>fsociety</h1>
+
+  <!-- Description -->
+  <p>
+    fsociety is an underground hacktivist group dedicated to exposing corruption,
+    fighting corporate control, and challenging modern systems of power.
+    Operating anonymously, fsociety believes that true freedom can only exist
+    when people regain control over their data, finances, and digital identities.
+  </p>
 
   <!-- Footer -->
   <footer>
-    © 2026 fsociety • Stay anonymous
+    © fsociety — Control is an illusion
   </footer>
 
 </body>
